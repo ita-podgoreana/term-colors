@@ -1,0 +1,71 @@
+# Palette source of truth for terminal colors.
+# Keys here must match bashrc-colors.sh.
+version: 1
+theme: cron-jobs
+
+colors:
+  ink:
+    code: 236
+    hex: "#1c1c1c"
+    use: primary text
+  paper:
+    code: 255
+    hex: "#eeeeee"
+    use: secondary text
+  slate:
+    code: 240
+    hex: "#585858"
+    use: comments and timestamps
+  fog:
+    code: 250
+    hex: "#bcbcbc"
+    use: disabled labels
+  moss:
+    code: 64
+    hex: "#5f8700"
+    use: success
+  amber:
+    code: 136
+    hex: "#af8700"
+    use: warnings
+  ember:
+    code: 166
+    hex: "#d75f00"
+    use: errors
+  rust:
+    code: 131
+    hex: "#af5f5f"
+    use: failed jobs
+  tide:
+    code: 31
+    hex: "#0087af"
+    use: links and paths
+  sky:
+    code: 74
+    hex: "#5fafd7"
+    use: prompts
+  iris:
+    code: 61
+    hex: "#5f5faf"
+    use: branch names
+  plum:
+    code: 96
+    hex: "#875f87"
+    use: section rules
+  sand:
+    code: 180
+    hex: "#d7af87"
+    use: durations
+  lime:
+    code: 118
+    hex: "#87d700"
+    use: active timers
+  steel:
+    code: 67
+    hex: "#5f87af"
+    use: counts and totals
+
+groups:
+  status: [moss, amber, ember, rust]
+  chrome: [slate, fog, steel]
+  accent: [tide, sky, iris, plum, sand, lime]
